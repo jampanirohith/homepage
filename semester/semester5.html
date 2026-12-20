@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semester 5 Courses | Jampani Rohith</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .semester-page { max-width: 1000px; margin: 0 auto; padding: 32px 24px; }
+    .semester-back { display: inline-block; margin-bottom: 18px; color: #0056b3; text-decoration: none; }
+    .semester-back:hover { text-decoration: underline; }
+    .course-section { margin-top: 26px; }
+    .course-section h3 { margin: 0 0 12px; }
+    .course-table-wrap { width: 100%; overflow-x: auto; }
+    .course-table { width: 100%; min-width: 540px; border-collapse: collapse; }
+    .course-table th, .course-table td { border: 1px solid #e0e0e0; padding: 11px 12px; text-align: left; vertical-align: top; }
+    .course-table th { background: #f8f9fa; color: #222; font-weight: 600; }
+    .course-table .course-code { white-space: nowrap; width: 150px; }
+    .course-count { margin-top: 22px; color: #555; }
+    @media (max-width: 600px) { .semester-page { padding: 24px 16px; } }
+  </style>
+</head>
+<body>
+  <main class="semester-page">
+    <a class="semester-back" href="../index.html">← Back to portfolio</a>
+    <h2>Semester 5 Courses</h2>
+    <p>BS-MS Mathematics · 2024 batch</p>
+
+    <section class="course-section" aria-labelledby="core-courses-heading">
+      <h3 id="core-courses-heading">Core Courses / Humanities</h3>
+      <div class="course-table-wrap">
+        <table class="course-table">
+          <thead>
+            <tr>
+              <th class="course-code" scope="col">Course Code</th>
+              <th scope="col">Course Name</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="course-code">MAT303</td><td>Metric Spaces</td></tr>
+            <tr><td class="course-code">MAT304</td><td>Abstract Algebra</td></tr>
+            <tr><td class="course-code">MAT308</td><td>Mathematics Lab</td></tr>
+            <tr><td class="course-code">MAT313</td><td>Linear Algebra</td></tr>
+            <tr><td class="course-code">MAT314</td><td>Numerical Analysis</td></tr>
+            <tr><td class="course-code">MAT321</td><td>Complex Analysis</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="course-section" aria-labelledby="minor-courses-heading">
+      <h3 id="minor-courses-heading">Minor Courses</h3>
+      <div class="course-table-wrap">
+        <table class="course-table">
+          <thead>
+            <tr>
+              <th class="course-code" scope="col">Course Code</th>
+              <th scope="col">Course Name</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="course-code">DSC321</td><td>Design and Analysis of Algorithms</td></tr>
+            <tr><td class="course-code">DSC322</td><td>Applied Regression Analysis</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="course-count">8 courses · 6 core courses and 2 minor courses</p>
+  </main>
+</body>
+</html>
