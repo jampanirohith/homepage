@@ -30,7 +30,7 @@ const FEATURED_REPOSITORY_NAMES = [
     'vachikaofficial',
     'Edge-Based-Smart-Suspension',
     'file-manager',
-    'iisertvm-autofirewallauthenticationprivate'
+    'iisertvm-classroomseatmap'
 ];
 
 function createRepositoryCard(repository, featured = false) {
