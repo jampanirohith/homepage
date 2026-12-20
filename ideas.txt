@@ -3,3 +3,7 @@
 2. Courses and Certifications to add:  CUET-UG Rank Card, IAT Rank Card, JEE Mains Rank Card, TSMJBC Result, TSRJC Result
 
 3. Add my iiser tvm offer letter to my education
+
+4. Dark Mode
+
+5. Add a button for contact and can deliver the message direclty from website like fourm

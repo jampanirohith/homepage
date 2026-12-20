@@ -29,8 +29,8 @@ const GITHUB_USERNAME = 'jampanirohith';
 const FEATURED_REPOSITORY_NAMES = [
     'vachikaofficial',
     'Edge-Based-Smart-Suspension',
-    'OpenCV-Projects',
-    'modus'
+    'file-manager',
+    'iisertvm-autofirewallauthenticationprivate'
 ];
 
 function createRepositoryCard(repository, featured = false) {
